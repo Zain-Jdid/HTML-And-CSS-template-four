@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Render all elements normaly -->
+    <!-- <link rel="stylesheet" href="css/normaliz.css" /> -->
+    <!-- Font awesome library -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Main css file -->
+    <link rel="stylesheet" href="css/master.css" />
+    <!-- Framwork css file -->
+    <link rel="stylesheet" href="css/framwork.css" />
+    <!-- Goodle fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <div class="sidebar">
+        <h3>Zain</h3>
+        <ul>
+          <li>
+            <a href="index.html" class="">
+              <i class="fa-regular fa-chart-bar"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="settings.html" class="">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="profile.html" class="active">
+              <i class="fa-regular fa-user"></i>
+              <span>Profile</span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="courses.html" class="">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Courses</span>
+            </a>
+          </li>
+          <li>
+            <a href="friends.html" class="">
+              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <span>Friends</span>
+            </a>
+          </li>
+          <li>
+            <a href="files.html" class="">
+              <i class="fa-regular fa-file"></i>
+              <span>Files</span>
+            </a>
+          </li>
+          <li>
+            <a href="plans.html" class="">
+              <i class="fa-regular fa-credit-card"></i>
+              <span>Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content">
+        <header>
+          <div class="search">
+            <input type="text" placeholder="Type A Keyword" />
+          </div>
+          <div class="notification">
+            <div class="bell">
+              <i class="fa-regular fa-bell fa-lg"></i>
+            </div>
+            <img src="images/avatar.png" alt="" />
+          </div>
+        </header>
+        <h1>Profile</h1>
+        <div class="profile-page">
+          <!-- Start overview -->
+          <div class="overview">
+            <div class="avatar-box">
+              <img src="images/avatar.png" alt="" />
+              <h3>Zain Jdeed</h3>
+              <p>Level 20</p>
+              <div class="range"></div>
+              <div class="stars">
+                <i class="fa-solid fa-star c-orange fs-13"></i>
+                <i class="fa-solid fa-star c-orange fs-13"></i>
+                <i class="fa-solid fa-star c-orange fs-13"></i>
+                <i class="fa-solid fa-star c-orange fs-13"></i>
+                <i class="fa-solid fa-star c-orange fs-13"></i>
+              </div>
+              <span>550 Rating</span>
+            </div>
+            <div class="info">
+              <div class="info-box">
+                <div class="info-type">General Information</div>
+                <div class="p"><span>Full Name: </span>Zain Jdeed</div>
+                <div class="p"><span>Gender: </span>Male</div>
+                <div class="p"><span>Country: </span>Syria</div>
+                <div class="p">
+                  <label>
+                    <input type="checkbox" class="toggle-checkbox" checked />
+                    <div class="toggle-switch"></div>
+                  </label>
+                </div>
+              </div>
+              <div class="info-box">
+                <div class="info-type">Personal Information</div>
+                <div class="p"><span>Email: </span>z@nn.sa</div>
+                <div class="p"><span>Phone: </span>0994049840</div>
+                <div class="p"><span>Date Of Birth: </span>14/1/1999</div>
+                <div class="p">
+                  <label>
+                    <input type="checkbox" class="toggle-checkbox" />
+                    <div class="toggle-switch"></div>
+                  </label>
+                </div>
+              </div>
+              <div class="info-box">
+                <div class="info-type">Job Information</div>
+                <div class="p"><span>Title: </span>Front End Developer</div>
+                <div class="p">
+                  <span> Programming Language: </span>Java Script
+                </div>
+                <div class="p"><span>Years Of Experience: </span>2+</div>
+                <label>
+                  <input type="checkbox" class="toggle-checkbox" checked />
+                  <div class="toggle-switch"></div>
+                </label>
+              </div>
+              <div class="info-box">
+                <div class="info-type">Billing Information</div>
+                <div class="p"><span>Payment Method: </span>Paypal</div>
+                <div class="p">
+                  <span>Email: </span>zain09940048540@gmail.com
+                </div>
+                <div class="p"><span>Subscription: </span>Monthly</div>
+                <label>
+                  <input type="checkbox" class="toggle-checkbox" />
+                  <div class="toggle-switch"></div>
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- End overview -->
+          <!-- ِStart other data -->
+          <div class="other-data">
+            <!-- Start skills -->
+            <div class="skills">
+              <h2 class="m-0 mb-10">My Skills</h2>
+              <span class="c-grey d-block mb-20 fs-15"
+                >Complete Skills List</span
+              >
+              <div>
+                <span>HTML</span>
+                <span>Pugjs</span>
+                <span>HAML</span>
+              </div>
+              <div>
+                <span>CSS</span>
+                <span>SASS</span>
+                <span>Stylus</span>
+              </div>
+              <div>
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+              </div>
+              <div>
+                <span>Vuejs</span>
+                <span>Reactjs</span>
+              </div>
+              <div>
+                <span>Jest</span>
+                <span>Jasmine</span>
+              </div>
+              <div>
+                <span>PHP</span>
+                <span>Laravel</span>
+              </div>
+              <div>
+                <span>Python</span>
+                <span>Django</span>
+              </div>
+            </div>
+            <!-- End skills -->
+            <!-- Start activities -->
+            <div class="activities">
+              <h2 class="m-0 mb-10">Latest Activities</h2>
+              <span class="c-grey d-block mb-20 fs-15"
+                >Latest Activities Done By The User</span
+              >
+              <div class="act-box">
+                <div class="done">
+                  <img src="images/activity-01.png" alt="" />
+                  <div class="text">
+                    <p>Store</p>
+                    <span>Bought The Mastering Python Course</span>
+                  </div>
+                </div>
+                <div class="time">
+                  <p>18:10</p>
+                  <span>Yesterday</span>
+                </div>
+              </div>
+              <div class="act-box">
+                <div class="done">
+                  <img src="images/activity-02.png" alt="" />
+                  <div class="text">
+                    <p>Academy</p>
+                    <span>Got The PHP Certificate</span>
+                  </div>
+                </div>
+                <div class="time">
+                  <p>16:05</p>
+                  <span>Yesterday</span>
+                </div>
+              </div>
+              <div class="act-box">
+                <div class="done">
+                  <img src="images/activity-03.png" alt="" />
+                  <div class="text">
+                    <p>Badges</p>
+                    <span>Unlocked The 10 Skills Badge</span>
+                  </div>
+                </div>
+                <div class="time">
+                  <p>18:05</p>
+                  <span>Yesterday</span>
+                </div>
+              </div>
+              <div class="act-box">
+                <div class="done">
+                  <img src="images/activity-01.png" alt="" />
+                  <div class="text">
+                    <p>Store</p>
+                    <span>Bought The Typescript Course</span>
+                  </div>
+                </div>
+                <div class="time">
+                  <p>12:05</p>
+                  <span>Yesterday</span>
+                </div>
+              </div>
+            </div>
+            <!-- End activities -->
+          </div>
+          <!-- End other data -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

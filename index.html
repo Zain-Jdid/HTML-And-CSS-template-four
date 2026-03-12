@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Render all elements normaly -->
+    <!-- <link rel="stylesheet" href="css/normaliz.css" /> -->
+    <!-- Font awesome library -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Main css file -->
+    <link rel="stylesheet" href="css/master.css" />
+    <!-- Framwork css file -->
+    <link rel="stylesheet" href="css/framwork.css" />
+    <!-- Goodle fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <div class="sidebar">
+        <h3>Zain</h3>
+        <ul>
+          <li>
+            <a href="index.html" class="active">
+              <i class="fa-regular fa-chart-bar"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="settings.html" class="">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="profile.html" class="">
+              <i class="fa-regular fa-user"></i>
+              <span>Profile</span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="courses.html" class="">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Courses</span>
+            </a>
+          </li>
+          <li>
+            <a href="friends.html" class="">
+              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <span>Friends</span>
+            </a>
+          </li>
+          <li>
+            <a href="files.html" class="">
+              <i class="fa-regular fa-file"></i>
+              <span>Files</span>
+            </a>
+          </li>
+          <li>
+            <a href="plans.html" class="">
+              <i class="fa-regular fa-credit-card"></i>
+              <span>Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content">
+        <header>
+          <div class="search">
+            <input type="text" placeholder="Type A Keyword" />
+          </div>
+          <div class="notification">
+            <div class="bell">
+              <i class="fa-regular fa-bell fa-lg"></i>
+            </div>
+            <img src="images/avatar.png" alt="" />
+          </div>
+        </header>
+        <h1>Dashboard</h1>
+        <div class="wrapper">
+          <!-- Start welcome -->
+          <div class="welcome">
+            <div class="first">
+              <div class="right">
+                <h2>Welcome</h2>
+                <span>Zain</span>
+              </div>
+              <img src="images/welcome.png" alt="" />
+            </div>
+            <div class="second">
+              <img src="images/avatar.png" alt="" />
+              <div class="data">
+                <div class="box">
+                  Zain Jdeed
+                  <span>Developer</span>
+                </div>
+                <div class="box">
+                  80
+                  <span>Projects</span>
+                </div>
+                <div class="box">
+                  $8500
+                  <span>Earned</span>
+                </div>
+              </div>
+              <a href="#" class="btn">Profile</a>
+            </div>
+          </div>
+          <!-- End welcome -->
+          <!-- Start quick -->
+          <div class="quick">
+            <h2 class="m-0 mb-10">Quick draft</h2>
+            <span class="c-grey d-block mb-20"
+              >Write a draft for your ideas</span
+            >
+            <input type="text" placeholder="Title" />
+            <textarea placeholder="Your Thought"></textarea>
+            <a href="#">Save</a>
+          </div>
+          <!-- End quick -->
+          <!-- Start yearly targets -->
+          <div class="yearly">
+            <h2 class="m-0 mb-10">Yearly Targets</h2>
+            <span class="c-grey d-block mb-20 fs-15">Targets of the year</span>
+            <div class="targets one">
+              <div class="icon">
+                <i class="fa-solid fa-dollar-sign fa-lg"></i>
+              </div>
+              <div class="target">
+                <p>Money</p>
+                <span>$20.000</span>
+                <div class="percentage"></div>
+              </div>
+            </div>
+            <div class="targets two">
+              <div class="icon">
+                <i class="fa-solid fa-code fa-lg"></i>
+              </div>
+              <div class="target">
+                <p>Projects</p>
+                <span>24</span>
+                <div class="percentage"></div>
+              </div>
+            </div>
+            <div class="targets three">
+              <div class="icon">
+                <i class="fa-solid fa-user fa-lg"></i>
+              </div>
+              <div class="target">
+                <p>Team</p>
+                <span>12</span>
+                <div class="percentage"></div>
+              </div>
+            </div>
+          </div>
+          <!-- End yearly targets -->
+          <!-- Start tickets statistics -->
+          <div class="tickets">
+            <h2 class="m-0 mb-10">Tickets Statistics</h2>
+            <span class="c-grey d-block mb-20 fs-15"
+              >Everything About Support Tickets</span
+            >
+            <div class="boxes">
+              <div class="box">
+                <i class="fa-regular fa-rectangle-list fa-2x orange"></i>
+                <h2>2500</h2>
+                <span>Total</span>
+              </div>
+              <div class="box">
+                <i class="fa-solid fa-spinner fa-2x blue"></i>
+                <h2>500</h2>
+                <span>Pending</span>
+              </div>
+              <div class="box">
+                <i class="fa-regular fa-circle-check fa-2x green"></i>
+                <h2>1900</h2>
+                <span>closed</span>
+              </div>
+              <div class="box">
+                <i class="fa-regular fa-rectangle-xmark fa-2x red"></i>
+                <h2>100</h2>
+                <span>Deleted</span>
+              </div>
+            </div>
+          </div>
+          <!-- End tickets statistics -->
+          <!-- Start latest news -->
+          <div class="news">
+            <h2 class="m-0 mb-20">Latest News</h2>
+            <div class="box">
+              <img src="images/news-01.png" alt="" />
+              <div class="text">
+                <p>Created SASS Section</p>
+                <span>New SASS Examples & Tutorials</span>
+              </div>
+              <div class="days">3 Days Ago</div>
+            </div>
+            <div class="box">
+              <img src="images/news-02.png" alt="" />
+              <div class="text">
+                <p>Changed The Design</p>
+                <span>A Brand New Website Design</span>
+              </div>
+              <div class="days">5 Days Ago</div>
+            </div>
+            <div class="box">
+              <img src="images/news-03.png" alt="" />
+              <div class="text">
+                <p>Team Increased</p>
+                <span>3 Developers Joined The Team</span>
+              </div>
+              <div class="days">7 Days Ago</div>
+            </div>
+            <div class="box">
+              <img src="images/news-04.png" alt="" />
+              <div class="text">
+                <p>Added Payment Gateway</p>
+                <span>Many New Payment Gateways Added</span>
+              </div>
+              <div class="days">9 Days Ago</div>
+            </div>
+          </div>
+          <!-- End latest news -->
+          <!-- Start latest tasks -->
+          <div class="tasks">
+            <h2 class="m-0 mb-20">Latest Tasks</h2>
+            <div class="info">
+              <div class="text">
+                <p>Record One New Video</p>
+                <span>Record Python Create Exe Project</span>
+              </div>
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+            <div class="info">
+              <div class="text">
+                <p>Write Article</p>
+                <span>Write Low Level vs High Level Languages</span>
+              </div>
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+            <div class="info">
+              <div class="text">
+                <p>Finish Project</p>
+                <span>Publish Academy Programming Project</span>
+              </div>
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+            <div class="info deleted">
+              <div class="text">
+                <p>Attend The Meeting</p>
+                <span>Attend The Project Business Analysis Meeting</span>
+              </div>
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+            <div class="info">
+              <div class="text">
+                <p>Finish Lesson</p>
+                <span>Finish Teaching Flex Box</span>
+              </div>
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+          </div>
+          <!-- End latest tasks -->
+          <!-- Start top search items -->
+          <div class="search-items">
+            <h2 class="m-0 mb-20">Top Search Items</h2>
+            <div class="items">
+              <div class="head">
+                <span>Keyword</span>
+                <span>Search Count</span>
+              </div>
+              <div class="body">
+                <span>Programming</span>
+                <span>220</span>
+              </div>
+              <div class="body">
+                <span>JavaScript</span>
+                <span>180</span>
+              </div>
+              <div class="body">
+                <span>PHP</span>
+                <span>160</span>
+              </div>
+              <div class="body">
+                <span>Code</span>
+                <span>145</span>
+              </div>
+              <div class="body">
+                <span>Design</span>
+                <span>110</span>
+              </div>
+              <div class="body">
+                <span>Logic</span>
+                <span>95</span>
+              </div>
+            </div>
+          </div>
+          <!-- End top search items -->
+          <!-- Start latest uploads -->
+          <div class="uploads">
+            <h2 class="m-0 mb-20">Latest Uploads</h2>
+            <div class="box">
+              <img src="images/pdf.svg" alt="" />
+              <div class="text">
+                <p>my-file.pdf</p>
+                <span>Zain</span>
+              </div>
+              <div class="count">2.9mb</div>
+            </div>
+            <div class="box">
+              <img src="images/avi.svg" alt="" />
+              <div class="text">
+                <p>My-Video-File.avi</p>
+                <span>Admin</span>
+              </div>
+              <div class="count">4.9mb</div>
+            </div>
+            <div class="box">
+              <img src="images/psd.svg" alt="" />
+              <div class="text">
+                <p>My-Psd-File.pdf</p>
+                <span>Osama</span>
+              </div>
+              <div class="count">4.5mb</div>
+            </div>
+            <div class="box">
+              <img src="images/zip.svg" alt="" />
+              <div class="text">
+                <p>My-Zip-File.pdf</p>
+                <span>User</span>
+              </div>
+              <div class="count">8.9mb</div>
+            </div>
+            <div class="box">
+              <img src="images/dll.svg" alt="" />
+              <div class="text">
+                <p>My-DLL-File.pdf</p>
+                <span>Admin</span>
+              </div>
+              <div class="count">4.9mb</div>
+            </div>
+            <div class="box">
+              <img src="images/eps.svg" alt="" />
+              <div class="text">
+                <p>My-Eps-File.pdf</p>
+                <span>Designer</span>
+              </div>
+              <div class="count">8.9mb</div>
+            </div>
+          </div>
+          <!-- End latest uploads -->
+          <!-- Start last projects -->
+          <div class="projects">
+            <h2 class="m-0 mb-20">Last Project Progress</h2>
+            <div class="pro-box">
+              <img src="images/project.png" alt="" />
+              <div class="project">
+                <div class="circle"></div>
+                <span>Got The Project</span>
+              </div>
+              <div class="project">
+                <div class="circle"></div>
+                <span>Started The Project</span>
+              </div>
+              <div class="project">
+                <div class="circle"></div>
+                <span>The Project About To Finish</span>
+              </div>
+              <div class="project">
+                <div class="circle"></div>
+                <span>Test The Project</span>
+              </div>
+              <div class="project">
+                <div class="circle"></div>
+                <span>Finish The Project & Get Money</span>
+              </div>
+            </div>
+          </div>
+          <!-- End last projects -->
+          <!-- Start reminders -->
+          <div class="reminders">
+            <h2 class="m-0 mb-20">Reminders</h2>
+            <ul>
+              <li>
+                <div class="box blue"></div>
+                <div class="text">
+                  <span>Check My Tasks List</span>
+                  <span>28/09/2026 - 12:00am</span>
+                </div>
+              </li>
+              <li>
+                <div class="box green"></div>
+                <div class="text">
+                  <span>Check My Projects</span>
+                  <span>26/10/2026 - 12:00am</span>
+                </div>
+              </li>
+              <li>
+                <div class="box orange"></div>
+                <div class="text">
+                  <span>Call All My Clients</span>
+                  <span>05/11/2026 - 12:00am</span>
+                </div>
+              </li>
+              <li>
+                <div class="box red"></div>
+                <div class="text">
+                  <span>Finish The Development Workshop</span>
+                  <span>20/12/2026 - 12:00am</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- End reminders -->
+          <!-- Start post -->
+          <div class="post">
+            <h2 class="m-0 mb-20">Latest Post</h2>
+            <div class="person">
+              <img src="images/avatar.png" alt="" />
+              <div class="text">
+                <p class="m-0 name">Zain Jdeed</p>
+                <span>About 3 Hours Ago</span>
+              </div>
+            </div>
+            <div class="comment">
+              You can fool all of the people some of the time, and some of the
+              people all of the time, but you can't fool all of the people all
+              of the time.
+            </div>
+            <div class="logos">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span>1.8K</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comments"></i>
+                <span>500</span>
+              </div>
+            </div>
+          </div>
+          <!-- End post -->
+          <!-- Start social media stats -->
+          <div class="social-media">
+            <h2 class="m-0 mb-20">Social Media Stats</h2>
+            <div class="stats twitter">
+              <i class="fa-brands fa-twitter fa-2x"></i>
+              <span>90K Followers</span>
+              <div class="btn">Follow</div>
+            </div>
+            <div class="stats facebook">
+              <i class="fa-brands fa-facebook-f fa-2x"></i>
+              <span> 2M Like</span>
+              <div class="btn">Like</div>
+            </div>
+            <div class="stats youtube">
+              <i class="fa-brands fa-youtube fa-2x"></i>
+              <span>1M Subs</span>
+              <div class="btn">Subscribe</div>
+            </div>
+            <div class="stats linkedin">
+              <i class="fa-brands fa-linkedin fa-2x"></i>
+              <span>70K Followers</span>
+              <div class="btn">Follow</div>
+            </div>
+          </div>
+          <!-- End social media stats -->
+        </div>
+        <!-- Start table -->
+        <div class="table">
+          <h2 class="m-0 mb-20">Projects</h2>
+          <div class="responsive-table">
+            <table>
+              <thead>
+                <tr>
+                  <td>Name</td>
+                  <td>Finish Date</td>
+                  <td>Client</td>
+                  <td>Price</td>
+                  <td>Team</td>
+                  <td>Status</td>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5300</td>
+                  <td>
+                    <img src="images/team-01.png" alt="" />
+                    <img src="images/team-02.png" alt="" />
+                    <img src="images/team-03.png" alt="" />
+                    <img src="images/team-05.png" alt="" />
+                  </td>
+                  <td>
+                    <div class="btn orange">Pending</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Elzero Shop</td>
+                  <td>12 Oct 2021</td>
+                  <td>Elzero Company</td>
+                  <td>$1500</td>
+                  <td>
+                    <img src="images/team-01.png" alt="" />
+                    <img src="images/team-02.png" alt="" />
+                    <img src="images/team-05.png" alt="" />
+                  </td>
+                  <td><div class="btn blue">In Progress</div></td>
+                </tr>
+                <tr>
+                  <td>Bouba App</td>
+                  <td>05 Sep 2021</td>
+                  <td>Bouba</td>
+                  <td>$800</td>
+                  <td>
+                    <img src="images/team-02.png" alt="" />
+                    <img src="images/team-03.png" alt="" />
+                  </td>
+                  <td><div class="btn green">completed</div></td>
+                </tr>
+                <tr>
+                  <td>Mahmoud Website</td>
+                  <td>22 May 2021</td>
+                  <td>Mahmoud</td>
+                  <td>$600</td>
+                  <td>
+                    <img src="images/team-01.png" alt="" />
+                    <img src="images/team-02.png" alt="" />
+                  </td>
+                  <td><div class="btn green">Completed</div></td>
+                </tr>
+                <tr>
+                  <td>Sayed Website</td>
+                  <td>24 May 2021</td>
+                  <td>Sayed</td>
+                  <td>$300</td>
+                  <td>
+                    <img src="images/team-01.png" alt="" />
+                    <img src="images/team-02.png" alt="" />
+                  </td>
+                  <td><div class="btn red">Rejected</div></td>
+                </tr>
+                <tr>
+                  <td>Arena Application</td>
+                  <td>01 Mar 2021</td>
+                  <td>Arena Company</td>
+                  <td>$2600</td>
+                  <td>
+                    <img src="images/team-01.png" alt="" />
+                    <img src="images/team-02.png" alt="" />
+                    <img src="images/team-03.png" alt="" />
+                    <img src="images/team-04.png" alt="" />
+                  </td>
+                  <td><div class="btn green">Completed</div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- End table -->
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+:root {
+  --blue-color: #0075ff;
+  --blue-alt-color: #0d69d5;
+  --orange-color: #f59e0b;
+  --green-color: #22c55e;
+  --red-color: #f44336;
+  --grey-color: #888;
+}
+.d-block {
+    display: block;
+}
+/* Start margin */
+.m-0 {
+    margin: 0;
+}
+.mb-5 {
+  margin-bottom: 5px;
+}
+.mt-10 {
+  margin-top: 10px;
+}
+.mb-13 {
+  margin-bottom: 13px;
+}
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-15 {
+  margin-bottom: 15px;
+}
+.mb-20 {
+    margin-bottom: 20px;
+}
+/* End margin */
+/* Start colors */
+.c-grey {
+  color: var(--grey-color);
+}
+/* End colors */
+/* Start border */
+.rad-6 {
+    border-radius: 6px;
+}
+.rad-10 {
+    border-radius: 10px;
+}
+/* End border */
+/* Start font size */
+.fs-13 {
+  font-size: 13px;
+}
+.fs-15 {
+    font-size: 15px;
+}
+/* End font size */

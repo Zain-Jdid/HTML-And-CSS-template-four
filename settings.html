@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Render all elements normaly -->
+    <!-- <link rel="stylesheet" href="css/normaliz.css" /> -->
+    <!-- Font awesome library -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Main css file -->
+    <link rel="stylesheet" href="css/master.css" />
+    <!-- Framwork css file -->
+    <link rel="stylesheet" href="css/framwork.css" />
+    <!-- Goodle fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <div class="sidebar">
+        <h3>Zain</h3>
+        <ul>
+          <li>
+            <a href="index.html" class="">
+              <i class="fa-regular fa-chart-bar"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="settings.html" class="active">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="profile.html" class="">
+              <i class="fa-regular fa-user"></i>
+              <span>Profile</span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="courses.html" class="">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Courses</span>
+            </a>
+          </li>
+          <li>
+            <a href="friends.html" class="">
+              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <span>Friends</span>
+            </a>
+          </li>
+          <li>
+            <a href="files.html" class="">
+              <i class="fa-regular fa-file"></i>
+              <span>Files</span>
+            </a>
+          </li>
+          <li>
+            <a href="plans.html" class="">
+              <i class="fa-regular fa-credit-card"></i>
+              <span>Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content">
+        <header>
+          <div class="search">
+            <input type="text" placeholder="Type A Keyword" />
+          </div>
+          <div class="notification">
+            <div class="bell">
+              <i class="fa-regular fa-bell fa-lg"></i>
+            </div>
+            <img src="images/avatar.png" alt="" />
+          </div>
+        </header>
+        <h1>Settings</h1>
+        <div class="wrapper">
+          <!-- Start site control -->
+          <div class="site-control">
+            <h2 class="m-0 mb-10">Site Control</h2>
+            <span class="c-grey d-block mb-20 fs-15"
+              >Control The Website If There Is Maintenance</span
+            >
+            <div class="control mb-15">
+              <div class="text">
+                <span class="d-block mb-5">Website Control</span>
+                <span class="c-grey d-block fs-13"
+                  >Open/Close Website And Type The Reason</span
+                >
+              </div>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </div>
+            <textarea placeholder="Close Message Content"></textarea>
+          </div>
+          <!-- End site control -->
+          <!-- Start general info -->
+          <div class="general-info">
+            <h2 class="m-0 mb-10">General Info</h2>
+            <span class="c-grey d-block mb-20 fs-15"
+              >General Information About Your Account</span
+            >
+            <div>
+              <label for="">First Name</label>
+              <input type="text" name="" id="" placeholder="First Name" />
+            </div>
+            <div>
+              <label for="">Last Name</label>
+              <input type="text" name="" id="" placeholder="Last Name" />
+            </div>
+            <div>
+              <label for="">Email</label>
+              <input type="email" name="" id="" disabled value="z@nn.sa" />
+              <a href="#">Change</a>
+            </div>
+          </div>
+          <!-- End general info -->
+          <!-- Start security info -->
+          <div class="security">
+            <h2 class="m-0 mb-10">Security Info</h2>
+            <span class="c-grey d-block mb-20 fs-15"
+              >Security Information About Your Account</span
+            >
+            <div class="password">
+              <div class="text">
+                <span class="d-block mb-5">Password</span>
+                <span class="fs-13 c-grey mb-13"
+                  >Last Change On 25/10/2021</span
+                >
+              </div>
+              <a href="#" class="change">Change</a>
+            </div>
+            <div class="authentication">
+              <div class="text">
+                <span class="d-block mb-5">Two-Factor Authentication</span>
+                <span class="fs-13 c-grey mb-13"
+                  >Enable/Disable The Feature</span
+                >
+              </div>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </div>
+            <div class="devices">
+              <div class="text">
+                <span class="d-block mb-5">Devices</span>
+                <span class="fs-13 c-grey mb-13"
+                  >Check The Login Devices List</span
+                >
+              </div>
+              <a href="#" class="device-btn">Devices</a>
+            </div>
+          </div>
+          <!-- End security info -->
+          <!-- Start social info -->
+          <div class="social-info">
+            <h2 class="m-0 mb-10">Social Info</h2>
+            <span class="c-grey d-block mb-20 fs-15"
+              >Social Media Information</span
+            >
+            <div class="social-box">
+              <i class="fa-brands fa-twitter"></i>
+              <input type="text" placeholder="Twitter Username" />
+            </div>
+            <div class="social-box">
+              <i class="fa-brands fa-facebook-f"></i>
+              <input type="text" placeholder="Facebook Username" />
+            </div>
+            <div class="social-box">
+              <i class="fa-brands fa-linkedin"></i>
+              <input type="text" placeholder="linkedin Username" />
+            </div>
+            <div class="social-box">
+              <i class="fa-brands fa-youtube"></i>
+              <input type="text" placeholder="Twitter Username" />
+            </div>
+          </div>
+          <!-- End social info -->
+          <!-- Start widgets info -->
+          <div class="widgets-info">
+            <h2 class="m-0 mb-10">Widgets Info</h2>
+            <span class="c-grey d-block mb-20 fs-15">Show/Hide Widgets</span>
+            <form>
+              <div>
+                <input type="checkbox" id="quick" checked />
+                <label for="quick">Quick Draft</label>
+              </div>
+              <div>
+                <input type="checkbox" id="yearly" checked />
+                <label for="yearly">Yearly Targets</label>
+              </div>
+              <div>
+                <input type="checkbox" id="tickets" checked />
+                <label for="tickets">Tickets Statistics</label>
+              </div>
+              <div>
+                <input type="checkbox" id="news" checked />
+                <label for="news">Latest News</label>
+              </div>
+              <div>
+                <input type="checkbox" id="tasks" />
+                <label for="tasks">Latest Tasks</label>
+              </div>
+              <div>
+                <input type="checkbox" id="top" checked />
+                <label for="top">Top Search Items</label>
+              </div>
+            </form>
+          </div>
+          <!-- End widgets info -->
+          <!-- Start backup manager -->
+          <div class="backup-manager">
+            <h2 class="m-0 mb-10">Backup Manager</h2>
+            <span class="c-grey d-block mb-20 fs-15"
+              >Control Backup Time And Location</span
+            >
+            <form>
+              <div>
+                <input type="radio" id="daily" name="time" checked />
+                <label for="daily">Daily</label>
+              </div>
+              <div>
+                <input type="radio" id="weekly" name="time" />
+                <label for="weekly">Weekly</label>
+              </div>
+              <div>
+                <input type="radio" id="monthly" name="time" />
+                <label for="monthly">Monthly</label>
+              </div>
+            </form>
+            <div class="servers">
+              <input type="radio" name="server" id="ser-1" />
+              <label for="ser-1">
+                <i class="fa-solid fa-server "></i>
+                Megaman
+              </label>
+              <input type="radio" name="server" id="ser-2" />
+              <label for="ser-2">
+                <i class="fa-solid fa-server "></i>
+                Zain
+              </label>
+              <input type="radio" name="server" id="ser-3" />
+              <label for="ser-3">
+                <i class="fa-solid fa-server "></i>
+                Sigma
+              </label>
+            </div>
+          </div>
+          <!-- End backup manager -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
